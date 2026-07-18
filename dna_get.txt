@@ -1,0 +1,41 @@
+dna_get.py
+----------
+The code imports necessary modules and functions from the utils module.
+
+Global variables are defined:
+
+rounds_no: The number of rounds the algorithm will run.
+chromosome_length: The length of each chromosome in the population.
+decryption_key: The key used in the decryption process.
+The set_globals function is defined. It sets the values of rounds_no and decryption_key to random values.
+
+The encrypt_key function takes data and key as input and performs an XOR operation between them.
+
+The reshape function generates a chromosome population from a DNA sequence. It divides the sequence into chromosomes of equal length.
+
+The reverse_reshape function converts the chromosome population back into a DNA sequence.
+
+The rotate_crossover function performs a rotation crossover on each chromosome in the population. The rotation is either to the left or right based on a probability.
+
+The single_point_crossover function combines each pair of chromosomes in the population using a single-point crossover.
+
+The crossover function chooses a crossover type (rotation or single-point) based on a probability and applies the corresponding crossover operation on the population.
+
+The complement function flips the bits of a chromosome between two given points.
+
+The alter_dna_bases function randomly alters DNA bases (C, G, A, T) to another base.
+
+The mutation function applies the mutation operator by using complement and alter_dna_bases on each chromosome in the population.
+
+The dna_get function performs the DNA genetic encryption algorithm. It takes the input text and key and performs the following steps:
+
+Binarizes the text and converts it to a DNA sequence.
+Encrypts the data using the key and reshapes it into a chromosome population.
+Performs crossover and mutation operations on the population for a number of rounds.
+Returns the final DNA sequence.
+The main function is the entry point of the code. It reads the input text from a file, generates a random key, and sets the global variables.
+
+It then calls the dna_get function to perform the encryption process.
+The encrypted DNA sequence, the original text, and the decryption key are saved to separate files.
+Finally, the main function is called to start the encryption process.
+

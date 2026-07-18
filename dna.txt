@@ -1,0 +1,7 @@
+Encoding: Convert the plaintext or binary data into a DNA sequence. This conversion typically involves mapping the binary data to a set of DNA bases (adenine, thymine, cytosine, and guanine) based on a predefined encoding scheme. For example, representing '00' as adenine, '01' as thymine, '10' as cytosine, and '11' as guanine.
+
+Encryption: Apply encryption techniques to the DNA sequence.The encryption process modifies the DNA sequence in a way that makes it difficult to retrieve the original information without the decryption key.
+
+Decryption: To decrypt the DNA-encrypted data, the decryption key or algorithm is applied to reverse the encryption process. This involves reversing the operations performed during encryption to recover the original DNA sequence.
+
+Decoding: Convert the decrypted DNA sequence back into plaintext or binary data using the reverse mapping from the encoding step. This step retrieves the original information from the DNA sequence.
